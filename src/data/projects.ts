@@ -87,14 +87,14 @@ export const projects: Project[] = [
     primaryCategory: "Industrial",
     order: 3,
     summary:
-      "A processing facility that pairs solid masonry volumes with a perforated jaali panel and recessed glazing, with greenery on every level.",
+      "A food processing plant for Darshan Food in Bawal, Haryana. A perforated jaali screens the stair tower, and there are planters on every floor.",
     description:
-      "Meatzza Factory & Processing Unit in Bawal, Haryana, by Voussoir: solid masonry volumes, a perforated jaali panel, recessed glazing and greenery on every level.",
+      "Meatzza Factory & Processing Unit in Bawal, Haryana: a food processing plant by Voussoir, with a perforated jaali stair tower and planters on every floor.",
     narrative: [
-      "TODO: A food processing facility for Darshan Food in Bawal, Haryana. The frontage is composed of solid masonry volumes framed in terracotta-red fins, with *a perforated jaali panel* screening the stair tower and recessed glazing set deep into the walls.",
-      "TODO: Planting is threaded through every level — balcony planters, a landscaped forecourt and trees along the service yard — softening an industrial building and giving the people who work there a greener place to arrive.",
+      "TODO: The street front is made of solid masonry blocks framed by brick-red fins, with the windows set well back from the face of the wall. A perforated jaali screens the stair tower and glows after dark.",
+      "TODO: There are planters at each level, a planted forecourt, and trees along the service yard. This is a working factory, and the planting is there for the people who spend their shifts in it.",
     ],
-    hook: "TODO: A processing facility of solid masonry volumes, a perforated jaali and greenery on every level.",
+    hook: "TODO: Solid masonry, a jaali stair tower and planters on every floor.",
     ...images("meatzza", 4),
     drawings: { 4: 1.06 },
   },
@@ -108,15 +108,15 @@ export const projects: Project[] = [
     primaryCategory: "Residential",
     order: 1,
     summary:
-      "A contemporary residence designed around warm minimalism, natural textures, and seamless indoor–outdoor living, finished in warm neutrals, natural wood and stone.",
+      "A family house over several floors in GAIL Society, Noida. Climbers run the full height of the street front, and a planted pergola covers the roof.",
     description:
-      "Vana Residence, a contemporary home in Noida by Voussoir, designed around warm minimalism, natural wood and stone, and seamless indoor–outdoor living.",
+      "Vana Residence is a family house in Noida by Voussoir, built in stone and timber, with climbers up the full height of the street front and a roof garden.",
     narrative: [
-      "TODO: Vana is a multi-storey family home in Noida. Its street face is built from stone-clad volumes, timber louvres and deep balconies, with *a green wall of climbers* running the full height of the house and a pergola garden on the roof.",
-      "TODO: Inside, living, dining and kitchen run into one another under layered ceilings with concealed lighting. A marble feature wall anchors the living room, and full-height glazing brings the garden and balcony planting right up to the dining table.",
-      "TODO: The bedrooms keep the same palette of warm neutrals, wood and stone — fluted panels, a glass-fronted wardrobe, a window seat set into a deep reveal and a playful child's room. The bathrooms are wrapped in *veined marble and soft cove light*.",
+      "TODO: The street front is stone cladding, timber louvres and deep balconies. One strip of it, running the full height of the house, is given over to climbers. On the roof there is a garden under a pergola.",
+      "TODO: The sitting room, dining table and kitchen share one open floor. A marble wall marks the sitting area, and full-height glass puts the balcony planting right beside the table.",
+      "TODO: The bedrooms keep to the same wood, stone and pale plaster. One has a window seat built into a deep reveal; the child's room has a painted wall. The bathrooms are lined in veined marble.",
     ],
-    hook: "TODO: A warm, minimal home of natural wood and stone, open to the outdoors.",
+    hook: "TODO: A family house with climbers up the front and a garden on the roof.",
     ...images("vana", 18),
     drawings: { 18: 1.03 },
   },
@@ -130,15 +130,15 @@ export const projects: Project[] = [
     primaryCategory: "Residential",
     order: 5,
     summary:
-      "A U-shaped farmhouse organised around a central courtyard and pool, open to its garden and private from outside.",
+      "A five-bedroom farmhouse in Greater Noida, planned as three wings around a courtyard and pool.",
     description:
-      "A U-shaped farmhouse in Greater Noida by Voussoir, organised around a central courtyard and pool for seamless indoor–outdoor living and privacy.",
+      "A five-bedroom farmhouse in Greater Noida by Voussoir, planned as three wings around a courtyard and pool, with a double-height living room and verandah.",
     narrative: [
-      "TODO: A farmhouse in Greater Noida, laid out as a U around a central courtyard and pool. Every main room opens onto the courtyard, so the house is *open to its garden yet private* from the outside.",
-      "TODO: Deep verandas, planted edges and warm evening light make the courtyard the heart of the house — somewhere to gather, swim and sit out. The ground- and first-floor plans show how the wings wrap around the pool.",
-      "TODO: The site photographs record the walls and roof framing going up around the pool.",
+      "TODO: The plan is a U. Living and dining fill one wing and look straight across the pool to the verandah, the kitchen and two bedrooms on the far side. A double-height entrance hall joins the two.",
+      "TODO: Three more bedrooms are upstairs, reached by a walkway that looks down into the courtyard. The living room rises through both floors, with a spiral stair at one end.",
+      "TODO: The site photographs were taken while the walls and roof frame were going up.",
     ],
-    hook: "TODO: A U-shaped farmhouse organised around a central courtyard and pool, open yet private.",
+    hook: "TODO: Three wings around a courtyard and a pool.",
     ...images("farmhouse", 10),
     drawings: { 5: 1.14, 10: 1.08 },
   },
@@ -152,16 +152,17 @@ export const projects: Project[] = [
     primaryCategory: "Commercial",
     order: 4,
     summary:
-      "A workplace built around a sculptural reception ceiling and a terrazzo-clad reception desk.",
+      "A 3,200 sq ft office in Noida with 22 workstations, planned around a curved reception under a ribbon ceiling.",
     description:
-      "Escon Office in Noida by Voussoir: a workplace built around a sculptural reception ceiling and a terrazzo-clad desk, its values made tangible in material.",
+      "Escon Office is a 3,200 sq ft workplace interior in Noida by Voussoir, with 22 workstations planned around a curved reception and a terrazzo-clad desk.",
     narrative: [
-      "TODO: An office for Escon in Noida, organised around a reception that sets the tone for the whole workplace. *A sculptural ribbon ceiling* sweeps across the entrance, and the reception desk is clad in terracotta-toned terrazzo.",
-      "TODO: Curved lounge seating, planters and soft cove lighting make the waiting area feel like a lobby rather than a corridor, and the boardroom looks out over the city through full-height glass.",
-      "TODO: The plan groups workstations, meeting rooms, private offices and a pantry around the reception.",
+      "TODO: You come in under a ribbon ceiling that winds across the reception. The desk below it is clad in brick-red terrazzo, and the seating follows the curve of the room, with planters in between.",
+      "TODO: The conference room has full-height glass on one side and looks out over the city.",
+      "TODO: The workstations are at the far end, next to the conference room. The MD's office, two smaller offices, a private lounge and the pantry are arranged around the reception.",
     ],
-    hook: "TODO: A workplace built around a sculptural ceiling and terrazzo-clad desk at reception.",
+    hook: "TODO: A 3,200 sq ft office planned around its reception.",
     ...images("escon", 5),
+    area: "3,200 sq ft",
     drawings: { 5: 1 },
   },
   {
@@ -174,15 +175,15 @@ export const projects: Project[] = [
     primaryCategory: "Residential",
     order: 2,
     summary:
-      "A private villa layered in stone, microtexture, wood, brass and fabric, with arched niches, sculpted wall panels and a garden court.",
+      "A house in Escon Villas, Greater Noida, with arched niches, sculpted wall panels and a garden court.",
     description:
-      "Panache Villa in Greater Noida by Voussoir: a private villa layered in stone, wood and brass, with arched niches, sculpted wall panels and a garden court.",
+      "Panache Villa is a house in Escon Villas, Greater Noida, by Voussoir, finished in stone, wood and brass, with arched niches, sculpted walls and a garden court.",
     narrative: [
-      "TODO: Panache Villa is a private home in Escon Villas, Greater Noida. Behind a façade of stone fins and warm lighting, the interiors are built around *arches, curves and sculpted relief* — arched niches, rounded wall panels and flowing ceiling coves.",
-      "TODO: The living and dining spaces pair a large marble feature wall with brass inlays and microtexture finishes. Each bedroom takes a different headboard wall — sculpted leaf panels, fluted upholstery, stone — against the same calm, light palette.",
-      "TODO: Outdoors, a meditation garden, a bar pavilion under a timber pergola and a terrace spa carry the house into the open air. The photographs that close the set show the villa *as built on site*, carried through from the renders.",
+      "TODO: Tall stone fins line the front of the house. Inside, most of the lines are curved: the niches are arched, the wall panels are rounded, and coves run around the ceilings.",
+      "TODO: The living and dining rooms share a large marble wall with brass inlay. Each bedroom has its own headboard wall, one in sculpted leaf panels, another in fluted upholstery. The colours stay pale throughout.",
+      "TODO: Outside there is a small meditation garden, a bar under a timber pergola, and a spa on the terrace. The photographs at the end were taken on site; the images before them are renders.",
     ],
-    hook: "TODO: A private villa layered in stone, wood and brass, carried from render to site.",
+    hook: "TODO: A villa of arches and curved walls, shown in renders and on site.",
     ...images("panache", 19),
     drawings: { 19: 1.08 },
   },
@@ -196,14 +197,14 @@ export const projects: Project[] = [
     primaryCategory: "Interiors",
     order: 6,
     summary:
-      "An apartment with soft natural light, a layered ceiling and a textured screen that divides without closing off.",
+      "An apartment in Greater Noida with pale panelled walls and a glass and brass screen between the living and dining rooms.",
     description:
-      "Serene Residence, a Greater Noida interior by Voussoir: calm, warm, layered living with soft natural light, a layered ceiling and a textured screen.",
+      "Serene Residence is an apartment interior in Greater Noida by Voussoir, with pale panelled walls and a glass and brass screen between living and dining.",
     narrative: [
-      "TODO: A private apartment in Greater Noida, designed for calm, everyday living. Soft natural light, pale wall panelling and a layered ceiling with ring pendants give the living room its quiet character.",
-      "TODO: *A textured glass-and-brass screen* separates the living room from the dining area without closing it off, and the bedroom settles into warmer tones of timber slats and wood flooring.",
+      "TODO: The living room is kept pale so that it holds the daylight. The walls are panelled, the ceiling is stepped, and the lights are plain ring pendants.",
+      "TODO: A textured glass and brass screen stands between living and dining. It separates the rooms and still lets light through. The bedroom is warmer, with timber slats behind the bed and a wood floor.",
     ],
-    hook: "TODO: Calm, layered living shaped by soft natural light and a textured dividing screen.",
+    hook: "TODO: A pale, quiet apartment with a glass and brass screen between living and dining.",
     ...images("serene", 4),
   },
   {
@@ -216,15 +217,15 @@ export const projects: Project[] = [
     primaryCategory: "Residential",
     order: 7,
     summary:
-      "A soft neutral palette, layered ceilings and arched details, planned around circulation, natural light and ventilation.",
+      "A three-bedroom apartment in Noida, planned around daylight and ventilation and finished in light, neutral colours.",
     description:
-      "Aria Vista, a Noida residence by Voussoir in a soft neutral palette, with layered ceilings and arched details planned around natural light and ventilation.",
+      "Aria Vista is a three-bedroom apartment in Noida by Voussoir, planned around daylight and ventilation, with light panelling, brass trim and arched details.",
     narrative: [
-      "TODO: A family apartment in Noida in a soft neutral palette, planned around circulation, natural light and ventilation. The living room pairs light panelling and brass trims with an arched botanical mural.",
-      "TODO: Each bedroom has its own character — a blush-pink room built around *a circular textured headboard wall* and an arched reading nook, and a child's room with a climbing wall and playful arched storage.",
-      "TODO: A warm timber kitchen and the furnished plan complete the set.",
+      "TODO: The living room has light panelling with brass trim, and a botanical mural set inside an arch.",
+      "TODO: No two bedrooms are alike. One is blush pink, with a round textured wall behind the bed and an arched reading nook. The child's room has a climbing wall and arched storage.",
+      "TODO: The kitchen is in timber. The furnished plan is the last image.",
     ],
-    hook: "TODO: A soft neutral home of layered ceilings and arches, planned around light and air.",
+    hook: "TODO: A three-bedroom apartment planned around daylight and ventilation.",
     ...images("aria-vista", 6),
     drawings: { 6: 1.07 },
   },
@@ -238,15 +239,15 @@ export const projects: Project[] = [
     primaryCategory: "Residential",
     order: 8,
     summary:
-      "One generous living and dining space, detailed with arched niches and fluted panelling.",
+      "A home in Greater Noida with one large room for living and dining, detailed with arched niches and fluted panelling.",
     description:
-      "The Alcove, a Greater Noida residence by Voussoir: layered spaces for everyday living, blending texture, light, arcuate niches and fluted panelling.",
+      "The Alcove is a home in Greater Noida by Voussoir, with one large living and dining room, marble-clad walls, arched niches and fluted panelling throughout.",
     narrative: [
-      "TODO: A private residence in Greater Noida built around one generous living and dining space. Layered ceilings, a crystal chandelier and marble-clad walls set a light, refined backdrop for everyday family life.",
-      "TODO: The detail is in the edges — *arcuate niches*, fluted panelling and brass-trimmed recesses break the walls into softer, layered surfaces.",
-      "TODO: The bedrooms are quieter: an arched headboard alcove with a botanical mural, and a floating bed against panelled walls.",
+      "TODO: Living and dining share one large room, with marble on the walls and a crystal chandelier under a stepped ceiling.",
+      "TODO: Long walls can look blank in a room this size. Arched niches, fluted panels and brass-trimmed recesses break them up.",
+      "TODO: The bedrooms are plainer. One has a botanical mural inside an arched headboard. In the other, the bed floats against a panelled wall.",
     ],
-    hook: "TODO: Layered spaces for everyday living, detailed down to the arcuate niche and fluted paneling.",
+    hook: "TODO: One large living and dining room, with arched niches and fluted panels.",
     ...images("the-alcove", 6),
   },
   {
@@ -259,14 +260,14 @@ export const projects: Project[] = [
     primaryCategory: "Residential",
     order: 9,
     summary:
-      "An early work from the practice's founding experience: a courtyard residence organised around public, semi-private and private zones.",
+      "A courtyard house in Byvara, Madhya Pradesh, completed in 2001. It is the earliest project shown here.",
     description:
-      "Vijayvargiya Residence in Byvara, Madhya Pradesh: an early courtyard house from Voussoir's founding experience, with public, semi-private and private zones.",
+      "Vijayvargiya Residence is a courtyard house in Byvara, Madhya Pradesh, completed in 2001, with red plaster bands, a timber pergola and a cylindrical tower.",
     narrative: [
-      "TODO: An early residence from the practice's founding experience, in Byvara, Madhya Pradesh. The house is organised into *public, semi-private and private zones* around a central courtyard.",
-      "TODO: Deep red bands, a timber pergola and a cylindrical tower give the house its profile, with a patterned boundary wall along the street.",
+      "TODO: The rooms are arranged around a planted courtyard, which brings light and air into the middle of the house. Living and dining are at the front by the entrance, with the kitchen and bedrooms further in.",
+      "TODO: Red bands run around both floors. A timber pergola shades the upper terrace, a cylindrical tower stands behind it, and the boundary wall dips in curves along the street.",
     ],
-    hook: "TODO: An early courtyard residence organised into public, semi-private and private zones.",
+    hook: "TODO: A courtyard house from 2001, the earliest project shown here.",
     ...images("vijayvargiya", 2),
     drawings: { 2: 1 },
   },

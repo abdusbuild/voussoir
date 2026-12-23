@@ -10,7 +10,7 @@ export const faqs: Faq[] = [
   {
     question: "How do you charge for your services?",
     answer:
-      "Every project is different, so our fees depend on its size and scope. After we understand what you need, we send a written fee proposal setting out the scope of work, and nothing begins until you have agreed to it.",
+      "It depends on the size of the project and how much of it you want us to handle. Once we know what you need, we send a written proposal with the scope and the fee. Nothing starts until you have agreed to it.",
   },
   {
     question: "Which areas do you work in?",
@@ -20,7 +20,7 @@ export const faqs: Faq[] = [
   {
     question: "Do you take on interior-only projects?",
     answer:
-      "Yes. Interiors is one of our core disciplines, from space planning and materials to lighting, furniture and joinery, for homes and workplaces alike.",
+      "Yes, for both homes and workplaces. We can plan the space and design the lighting, materials, furniture and joinery.",
   },
   {
     question: "Do you handle construction, or only design?",

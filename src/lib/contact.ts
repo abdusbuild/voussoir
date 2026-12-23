@@ -1,6 +1,6 @@
 /**
- * Contact form rules, shared by the client (instant feedback) and the server
- * action (the check that actually counts — anyone can POST around the UI).
+ * Contact form rules, shared by the form (quick feedback) and the server
+ * action (the check that counts, since anyone can POST around the UI).
  */
 
 export const PROJECT_TYPES = [
@@ -13,88 +13,88 @@ export const PROJECT_TYPES = [
   "Something else",
 ] as const;
 
-export const LIMITS = {
-  name: { min: 2, max: 100 },
-  email: { max: 254 },
-  phone: { minDigits: 7, maxDigits: 15 },
-  message: { min: 20, max: 2000 },
-} as const;
+export const LIMITS = { name: 80, email: 120, city: 80, msg: 3000 } as const;
 
-export type ContactField = "name" | "email" | "phone" | "projectType" | "message";
+export const CONTACT_FIELDS = [
+  "name",
+  "phone",
+  "email",
+  "city",
+  "type",
+  "msg",
+  "consent",
+] as const;
+
+export type ContactField = (typeof CONTACT_FIELDS)[number];
 export type ContactValues = Record<ContactField, string>;
-export type ContactErrors = Partial<Record<ContactField, string>>;
 
-export const EMPTY_VALUES: ContactValues = {
-  name: "",
-  email: "",
-  phone: "",
-  projectType: "",
-  message: "",
-};
+// 0-9 and the Devanagari digits.
+const DIGITS = /[0-9\u0966-\u096F]/g;
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-// Deliberately loose: one "@", no spaces, a dot in the domain. Stricter
-// patterns reject real addresses; the reply is the real test.
-const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-const PHONE_CHARS_RE = /^\+?[\d\s\-().]+$/;
-// Letters in any script, plus the spaces, apostrophes, hyphens and dots real
-// names use (O'Brien, Jean-Luc, A. Khan). No digits or other symbols.
-const NAME_RE = /^[\p{L}\p{M}][\p{L}\p{M}\s'’.\-]*$/u;
+export const stripDigits = (value: string) => value.replace(DIGITS, "");
 
-export function validateField(field: ContactField, raw: string): string | undefined {
-  const value = raw.trim();
-  switch (field) {
-    case "name":
-      if (!value) return "Please tell us your name.";
-      if (value.length < LIMITS.name.min) return "Please enter your full name.";
-      if (value.length > LIMITS.name.max)
-        return `Please keep your name under ${LIMITS.name.max} characters.`;
-      if (!NAME_RE.test(value))
-        return "Please use letters only — no numbers or symbols.";
-      return;
-    case "email":
-      if (!value) return "Please enter your email so we can reply.";
-      if (value.length > LIMITS.email.max || !EMAIL_RE.test(value))
-        return "Please enter a valid email address, like name@example.com.";
-      return;
-    case "phone": {
-      if (!value) return; // optional
-      const digits = value.replace(/\D/g, "").length;
-      if (
-        !PHONE_CHARS_RE.test(value) ||
-        digits < LIMITS.phone.minDigits ||
-        digits > LIMITS.phone.maxDigits
-      )
-        return "Please enter a valid phone number, like +91 98765 43210.";
-      return;
-    }
-    case "projectType":
-      if (!value) return "Please choose the kind of project.";
-      if (!(PROJECT_TYPES as readonly string[]).includes(value))
-        return "Please choose one of the listed options.";
-      return;
-    case "message":
-      if (!value) return "Please tell us a little about your project.";
-      if (value.length < LIMITS.message.min)
-        return `A little more detail helps — at least ${LIMITS.message.min} characters.`;
-      if (value.length > LIMITS.message.max)
-        return `Please keep it under ${LIMITS.message.max} characters.`;
-      return;
+/** Tidies the phone field while someone types or pastes into it. */
+export function cleanPhoneInput(raw: string): string {
+  let value = raw.replace(/[^\d+]/g, "");
+  if (value.startsWith("+")) {
+    // Still typing the country code: leave it until a number follows.
+    if ("+91".startsWith(value)) return value;
+    value = value.replace(/^\+(91)?/, "");
   }
+  value = value.replace(/\D/g, "");
+  if (value.length >= 12 && value.startsWith("91")) value = value.slice(2);
+  else if (value.length >= 11 && value.startsWith("0")) value = value.slice(1);
+  return value.slice(0, 10);
 }
 
-export const FIELD_ORDER: ContactField[] = [
-  "name",
-  "email",
-  "phone",
-  "projectType",
-  "message",
-];
+/** The ten digits of an Indian mobile number, or null if it isn't one. */
+function parsePhone(raw: string): string | null {
+  let digits = raw.replace(/\D/g, "");
+  if (digits.length === 12 && digits.startsWith("91")) digits = digits.slice(2);
+  else if (digits.length === 11 && digits.startsWith("0")) digits = digits.slice(1);
+  return /^[6-9]\d{9}$/.test(digits) ? digits : null;
+}
 
-export function validateAll(values: ContactValues): ContactErrors {
-  const errors: ContactErrors = {};
-  for (const field of FIELD_ORDER) {
-    const error = validateField(field, values[field]);
-    if (error) errors[field] = error;
-  }
-  return errors;
+type Result =
+  | { ok: true; enquiry: Omit<ContactValues, "consent"> }
+  | { ok: false; field: ContactField; message: string };
+
+/** Checks trimmed values in order and reports the first problem. */
+export function validateEnquiry(values: ContactValues): Result {
+  const fail = (field: ContactField, message: string): Result => ({ ok: false, field, message });
+  const { name, phone, email, city, type, msg, consent } = values;
+
+  if (name.length < 2 || name.length > LIMITS.name) return fail("name", "Please add your name.");
+  if (stripDigits(name) !== name) return fail("name", "Your name should not contain numbers.");
+
+  if (/[^\d\s()+-]/.test(phone))
+    return fail("phone", "The phone number can only have digits, spaces, brackets, + and -.");
+  const mobile = parsePhone(phone);
+  if (!mobile)
+    return fail("phone", "Please add a 10-digit mobile number, for example 98765 43210.");
+
+  if (email && (email.length > LIMITS.email || !EMAIL_RE.test(email)))
+    return fail("email", "That email address does not look right. You can also leave it empty.");
+
+  if (city.length > LIMITS.city || msg.length > LIMITS.msg)
+    return fail(
+      city.length > LIMITS.city ? "city" : "msg",
+      "That message is too long. Please shorten it.",
+    );
+
+  if (consent !== "yes")
+    return fail("consent", "Please tick the consent box so we can reply to you.");
+
+  return {
+    ok: true,
+    enquiry: {
+      name,
+      phone: `+91 ${mobile.slice(0, 5)} ${mobile.slice(5)}`,
+      email,
+      city,
+      type: (PROJECT_TYPES as readonly string[]).includes(type) ? type : "Something else",
+      msg,
+    },
+  };
 }

@@ -6,9 +6,9 @@ import { team } from "@/data/team";
 import { values } from "@/data/values";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Studio: The Idea and the People",
+  title: "Studio and People",
   description:
-    "The idea behind Voussoir, named for the wedge-shaped stone of an arch, and the people behind the practice, including founder and architect Nandini Singh.",
+    "Voussoir is named after the wedge-shaped stones in an arch. Meet founder and architect Nandini Singh and founding advisors Ravi N. Singh and Ismita Singh.",
   path: "/studio",
 });
 
@@ -17,12 +17,12 @@ export default function StudioPage() {
     <div className="wrap py-16">
       <section id="idea" className="scroll-mt-header">
         <h1 className="h2-style mb-10">
-          The idea behind Voussoir
+          Why the name
         </h1>
         <p className="max-w-2xl text-ink-soft">
-          A voussoir is one of the wedge-shaped stones that form an arch. Each
-          is cut for its place and gains its strength from the stones on either
-          side. We think about buildings the same way.
+          A voussoir is one of the wedge-shaped stones in an arch. Take one out
+          and the arch comes down. Buildings are like that too. Move a wall and
+          the structure, the light and the services all have to move with it.
         </p>
       </section>
 
@@ -40,6 +40,7 @@ export default function StudioPage() {
                 <ArchFrame
                   src={`/team/${person.slug}.webp`}
                   alt={`${person.name}, ${person.role}`}
+                  crop={person.crop}
                 />
               </div>
               <div>
@@ -93,11 +94,11 @@ export default function StudioPage() {
         <ul className="mt-10 border-b border-line-soft">
           {values.map((v) => (
             <li
-              key={v.number}
+              key={v.title}
               className="grid gap-x-10 gap-y-1 border-t border-line-soft py-5 sm:grid-cols-2 sm:items-baseline"
             >
               <h3>{v.title}</h3>
-              <p className="text-ink-soft">{v.tags}</p>
+              <p className="text-ink-soft">{v.body}</p>
             </li>
           ))}
         </ul>

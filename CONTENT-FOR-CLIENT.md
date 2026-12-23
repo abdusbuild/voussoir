@@ -17,55 +17,55 @@ The one-line hook shown under each project's name.
 
 ### Meatzza Factory & Processing Unit
 
-**Draft (please rewrite in your own words):** A processing facility of solid masonry volumes, a perforated jaali and greenery on every level.
+**Draft (please rewrite in your own words):** Solid masonry, a jaali stair tower and planters on every floor.
 
 **Your version:** 
 
 ### Vana Residence
 
-**Draft (please rewrite in your own words):** A warm, minimal home of natural wood and stone, open to the outdoors.
+**Draft (please rewrite in your own words):** A family house with climbers up the front and a garden on the roof.
 
 **Your version:** 
 
 ### Farmhouse
 
-**Draft (please rewrite in your own words):** A U-shaped farmhouse organised around a central courtyard and pool, open yet private.
+**Draft (please rewrite in your own words):** Three wings around a courtyard and a pool.
 
 **Your version:** 
 
 ### Escon Office
 
-**Draft (please rewrite in your own words):** A workplace built around a sculptural ceiling and terrazzo-clad desk at reception.
+**Draft (please rewrite in your own words):** A 3,200 sq ft office planned around its reception.
 
 **Your version:** 
 
 ### Panache Villa
 
-**Draft (please rewrite in your own words):** A private villa layered in stone, wood and brass, carried from render to site.
+**Draft (please rewrite in your own words):** A villa of arches and curved walls, shown in renders and on site.
 
 **Your version:** 
 
 ### Serene Residence
 
-**Draft (please rewrite in your own words):** Calm, layered living shaped by soft natural light and a textured dividing screen.
+**Draft (please rewrite in your own words):** A pale, quiet apartment with a glass and brass screen between living and dining.
 
 **Your version:** 
 
 ### Aria Vista
 
-**Draft (please rewrite in your own words):** A soft neutral home of layered ceilings and arches, planned around light and air.
+**Draft (please rewrite in your own words):** A three-bedroom apartment planned around daylight and ventilation.
 
 **Your version:** 
 
 ### The Alcove
 
-**Draft (please rewrite in your own words):** Layered spaces for everyday living, detailed down to the arcuate niche and fluted paneling.
+**Draft (please rewrite in your own words):** One large living and dining room, with arched niches and fluted panels.
 
 **Your version:** 
 
 ### Vijayvargiya Residence
 
-**Draft (please rewrite in your own words):** An early courtyard residence organised into public, semi-private and private zones.
+**Draft (please rewrite in your own words):** A courtyard house from 2001, the earliest project shown here.
 
 **Your version:** 
 
@@ -75,43 +75,43 @@ A short description of what happens at each stage of working with us.
 
 ### Understand
 
-**Draft (please rewrite in your own words):** We visit your site, listen to how you live and what you need, and give you a clear picture of what is possible.
+**Draft (please rewrite in your own words):** We visit the site and ask how you live or work, what you need and what you can spend. Then we tell you what looks possible.
 
 **Your version:** 
 
 ### Define
 
-**Draft (please rewrite in your own words):** We turn your wishes into a room-by-room brief with areas and priorities, so everyone agrees on what is being designed.
+**Draft (please rewrite in your own words):** We write the brief down room by room, with areas and priorities, and agree it with you before design begins.
 
 **Your version:** 
 
 ### Conceive
 
-**Draft (please rewrite in your own words):** We sketch the first ideas for form, layout and light, and show you drawings and views to react to.
+**Draft (please rewrite in your own words):** We sketch the first layouts and views. You see them early, while they are still easy to change.
 
 **Your version:** 
 
 ### Develop
 
-**Draft (please rewrite in your own words):** We refine the chosen design with structural and services engineers and help you choose materials and finishes.
+**Draft (please rewrite in your own words):** The chosen design goes to the structural and services engineers. You choose materials and finishes with us.
 
 **Your version:** 
 
 ### Document
 
-**Draft (please rewrite in your own words):** We prepare the detailed drawings and specifications your contractor builds from, so nothing is left to guesswork.
+**Draft (please rewrite in your own words):** We draw up what the contractor needs to price and build the job, down to doors, joinery and fixings.
 
 **Your version:** 
 
 ### Build
 
-**Draft (please rewrite in your own words):** We visit the site regularly, answer the builders' questions and check that what is built matches the design.
+**Draft (please rewrite in your own words):** We visit the site through construction, answer the contractor's questions and check the work against the drawings.
 
 **Your version:** 
 
 ### Realise
 
-**Draft (please rewrite in your own words):** We check the finished work, sort out remaining defects, and hand the space over to you ready to live in.
+**Draft (please rewrite in your own words):** We go through the finished building with you, list what still needs fixing, and hand over once it is done.
 
 **Your version:** 
 
@@ -186,145 +186,145 @@ Short paragraphs set between the photographs on each project's page. Until a par
 
 ### Meatzza Factory & Processing Unit
 
-**Draft (please rewrite in your own words):** A food processing facility for Darshan Food in Bawal, Haryana. The frontage is composed of solid masonry volumes framed in terracotta-red fins, with *a perforated jaali panel* screening the stair tower and recessed glazing set deep into the walls.
+**Draft (please rewrite in your own words):** The street front is made of solid masonry blocks framed by brick-red fins, with the windows set well back from the face of the wall. A perforated jaali screens the stair tower and glows after dark.
 
 **Your version:** 
 
 ### Meatzza Factory & Processing Unit
 
-**Draft (please rewrite in your own words):** Planting is threaded through every level — balcony planters, a landscaped forecourt and trees along the service yard — softening an industrial building and giving the people who work there a greener place to arrive.
+**Draft (please rewrite in your own words):** There are planters at each level, a planted forecourt, and trees along the service yard. This is a working factory, and the planting is there for the people who spend their shifts in it.
 
 **Your version:** 
 
 ### Vana Residence
 
-**Draft (please rewrite in your own words):** Vana is a multi-storey family home in Noida. Its street face is built from stone-clad volumes, timber louvres and deep balconies, with *a green wall of climbers* running the full height of the house and a pergola garden on the roof.
+**Draft (please rewrite in your own words):** The street front is stone cladding, timber louvres and deep balconies. One strip of it, running the full height of the house, is given over to climbers. On the roof there is a garden under a pergola.
 
 **Your version:** 
 
 ### Vana Residence
 
-**Draft (please rewrite in your own words):** Inside, living, dining and kitchen run into one another under layered ceilings with concealed lighting. A marble feature wall anchors the living room, and full-height glazing brings the garden and balcony planting right up to the dining table.
+**Draft (please rewrite in your own words):** The sitting room, dining table and kitchen share one open floor. A marble wall marks the sitting area, and full-height glass puts the balcony planting right beside the table.
 
 **Your version:** 
 
 ### Vana Residence
 
-**Draft (please rewrite in your own words):** The bedrooms keep the same palette of warm neutrals, wood and stone — fluted panels, a glass-fronted wardrobe, a window seat set into a deep reveal and a playful child's room. The bathrooms are wrapped in *veined marble and soft cove light*.
+**Draft (please rewrite in your own words):** The bedrooms keep to the same wood, stone and pale plaster. One has a window seat built into a deep reveal; the child's room has a painted wall. The bathrooms are lined in veined marble.
 
 **Your version:** 
 
 ### Farmhouse
 
-**Draft (please rewrite in your own words):** A farmhouse in Greater Noida, laid out as a U around a central courtyard and pool. Every main room opens onto the courtyard, so the house is *open to its garden yet private* from the outside.
+**Draft (please rewrite in your own words):** The plan is a U. Living and dining fill one wing and look straight across the pool to the verandah, the kitchen and two bedrooms on the far side. A double-height entrance hall joins the two.
 
 **Your version:** 
 
 ### Farmhouse
 
-**Draft (please rewrite in your own words):** Deep verandas, planted edges and warm evening light make the courtyard the heart of the house — somewhere to gather, swim and sit out. The ground- and first-floor plans show how the wings wrap around the pool.
+**Draft (please rewrite in your own words):** Three more bedrooms are upstairs, reached by a walkway that looks down into the courtyard. The living room rises through both floors, with a spiral stair at one end.
 
 **Your version:** 
 
 ### Farmhouse
 
-**Draft (please rewrite in your own words):** The site photographs record the walls and roof framing going up around the pool.
+**Draft (please rewrite in your own words):** The site photographs were taken while the walls and roof frame were going up.
 
 **Your version:** 
 
 ### Escon Office
 
-**Draft (please rewrite in your own words):** An office for Escon in Noida, organised around a reception that sets the tone for the whole workplace. *A sculptural ribbon ceiling* sweeps across the entrance, and the reception desk is clad in terracotta-toned terrazzo.
+**Draft (please rewrite in your own words):** You come in under a ribbon ceiling that winds across the reception. The desk below it is clad in brick-red terrazzo, and the seating follows the curve of the room, with planters in between.
 
 **Your version:** 
 
 ### Escon Office
 
-**Draft (please rewrite in your own words):** Curved lounge seating, planters and soft cove lighting make the waiting area feel like a lobby rather than a corridor, and the boardroom looks out over the city through full-height glass.
+**Draft (please rewrite in your own words):** The conference room has full-height glass on one side and looks out over the city.
 
 **Your version:** 
 
 ### Escon Office
 
-**Draft (please rewrite in your own words):** The plan groups workstations, meeting rooms, private offices and a pantry around the reception.
+**Draft (please rewrite in your own words):** The workstations are at the far end, next to the conference room. The MD's office, two smaller offices, a private lounge and the pantry are arranged around the reception.
 
 **Your version:** 
 
 ### Panache Villa
 
-**Draft (please rewrite in your own words):** Panache Villa is a private home in Escon Villas, Greater Noida. Behind a façade of stone fins and warm lighting, the interiors are built around *arches, curves and sculpted relief* — arched niches, rounded wall panels and flowing ceiling coves.
+**Draft (please rewrite in your own words):** Tall stone fins line the front of the house. Inside, most of the lines are curved: the niches are arched, the wall panels are rounded, and coves run around the ceilings.
 
 **Your version:** 
 
 ### Panache Villa
 
-**Draft (please rewrite in your own words):** The living and dining spaces pair a large marble feature wall with brass inlays and microtexture finishes. Each bedroom takes a different headboard wall — sculpted leaf panels, fluted upholstery, stone — against the same calm, light palette.
+**Draft (please rewrite in your own words):** The living and dining rooms share a large marble wall with brass inlay. Each bedroom has its own headboard wall, one in sculpted leaf panels, another in fluted upholstery. The colours stay pale throughout.
 
 **Your version:** 
 
 ### Panache Villa
 
-**Draft (please rewrite in your own words):** Outdoors, a meditation garden, a bar pavilion under a timber pergola and a terrace spa carry the house into the open air. The photographs that close the set show the villa *as built on site*, carried through from the renders.
+**Draft (please rewrite in your own words):** Outside there is a small meditation garden, a bar under a timber pergola, and a spa on the terrace. The photographs at the end were taken on site; the images before them are renders.
 
 **Your version:** 
 
 ### Serene Residence
 
-**Draft (please rewrite in your own words):** A private apartment in Greater Noida, designed for calm, everyday living. Soft natural light, pale wall panelling and a layered ceiling with ring pendants give the living room its quiet character.
+**Draft (please rewrite in your own words):** The living room is kept pale so that it holds the daylight. The walls are panelled, the ceiling is stepped, and the lights are plain ring pendants.
 
 **Your version:** 
 
 ### Serene Residence
 
-**Draft (please rewrite in your own words):** *A textured glass-and-brass screen* separates the living room from the dining area without closing it off, and the bedroom settles into warmer tones of timber slats and wood flooring.
+**Draft (please rewrite in your own words):** A textured glass and brass screen stands between living and dining. It separates the rooms and still lets light through. The bedroom is warmer, with timber slats behind the bed and a wood floor.
 
 **Your version:** 
 
 ### Aria Vista
 
-**Draft (please rewrite in your own words):** A family apartment in Noida in a soft neutral palette, planned around circulation, natural light and ventilation. The living room pairs light panelling and brass trims with an arched botanical mural.
+**Draft (please rewrite in your own words):** The living room has light panelling with brass trim, and a botanical mural set inside an arch.
 
 **Your version:** 
 
 ### Aria Vista
 
-**Draft (please rewrite in your own words):** Each bedroom has its own character — a blush-pink room built around *a circular textured headboard wall* and an arched reading nook, and a child's room with a climbing wall and playful arched storage.
+**Draft (please rewrite in your own words):** No two bedrooms are alike. One is blush pink, with a round textured wall behind the bed and an arched reading nook. The child's room has a climbing wall and arched storage.
 
 **Your version:** 
 
 ### Aria Vista
 
-**Draft (please rewrite in your own words):** A warm timber kitchen and the furnished plan complete the set.
+**Draft (please rewrite in your own words):** The kitchen is in timber. The furnished plan is the last image.
 
 **Your version:** 
 
 ### The Alcove
 
-**Draft (please rewrite in your own words):** A private residence in Greater Noida built around one generous living and dining space. Layered ceilings, a crystal chandelier and marble-clad walls set a light, refined backdrop for everyday family life.
+**Draft (please rewrite in your own words):** Living and dining share one large room, with marble on the walls and a crystal chandelier under a stepped ceiling.
 
 **Your version:** 
 
 ### The Alcove
 
-**Draft (please rewrite in your own words):** The detail is in the edges — *arcuate niches*, fluted panelling and brass-trimmed recesses break the walls into softer, layered surfaces.
+**Draft (please rewrite in your own words):** Long walls can look blank in a room this size. Arched niches, fluted panels and brass-trimmed recesses break them up.
 
 **Your version:** 
 
 ### The Alcove
 
-**Draft (please rewrite in your own words):** The bedrooms are quieter: an arched headboard alcove with a botanical mural, and a floating bed against panelled walls.
+**Draft (please rewrite in your own words):** The bedrooms are plainer. One has a botanical mural inside an arched headboard. In the other, the bed floats against a panelled wall.
 
 **Your version:** 
 
 ### Vijayvargiya Residence
 
-**Draft (please rewrite in your own words):** An early residence from the practice's founding experience, in Byvara, Madhya Pradesh. The house is organised into *public, semi-private and private zones* around a central courtyard.
+**Draft (please rewrite in your own words):** The rooms are arranged around a planted courtyard, which brings light and air into the middle of the house. Living and dining are at the front by the entrance, with the kitchen and bedrooms further in.
 
 **Your version:** 
 
 ### Vijayvargiya Residence
 
-**Draft (please rewrite in your own words):** Deep red bands, a timber pergola and a cylindrical tower give the house its profile, with a patterned boundary wall along the street.
+**Draft (please rewrite in your own words):** Red bands run around both floors. A timber pergola shades the upper terrace, a cylindrical tower stands behind it, and the boundary wall dips in curves along the street.
 
 **Your version:** 
 

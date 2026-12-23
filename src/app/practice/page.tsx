@@ -9,7 +9,7 @@ import { webpSize } from "@/lib/gallery";
 export const metadata: Metadata = pageMetadata({
   title: "Practice: Architecture, Interiors & Planning",
   description:
-    "How Voussoir works: architecture, interiors, planning and urban design, engineering and project management, brought together as one integrated process.",
+    "How Voussoir works, stage by stage, and the services we offer: architecture, interiors, planning and urban design, engineering and project management.",
   path: "/practice",
 });
 
@@ -19,11 +19,10 @@ export default function PracticePage() {
       {/* Starts under the transparent header, so the tint runs to the top. */}
       <section className="bg-sketch-sheet -mt-(--header-h) pt-(--header-h)">
         <div className="wrap pt-16 pb-24">
-          <SectionHeader as="h1" title="Design begins with listening" />
+          <SectionHeader as="h1" title="How we work" />
           <p className="mt-10 max-w-2xl text-ink-soft text-[1.1875rem] leading-[1.6] sm:text-lg sm:leading-[1.65]">
-            Every project starts with the place and the people who will use it.
-            We work from there, through planning, drawings and coordination, to
-            the finished building.
+            We start on site, and with the people who will use the building. A
+            good deal is settled there, before we draw anything.
           </p>
           {/* The brightness lifts the drawing's own #f6f6f6 sheet to white, which
               multiply then drops, leaving only the lines on the section. */}
@@ -39,7 +38,7 @@ export default function PracticePage() {
 
       <div className="wrap pb-16">
       <div className="mt-8">
-        <h2 className="mb-8">Our approach</h2>
+        <h2 className="mb-8">What we look at</h2>
         <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-10">
           {approach.map((item) => (
             <div key={item.title}>
@@ -67,10 +66,9 @@ export default function PracticePage() {
       </section>
 
       <div className="mt-24">
-        <h2 className="mb-6">Disciplines</h2>
+        <h2 className="mb-6">What we do</h2>
         <p className="max-w-3xl text-ink-soft">
-          Planning, architecture, interiors, engineering and project delivery,
-          handled as one process.
+          Our services, from planning a site to managing the project on it.
         </p>
 
         {/* Discipline images are low-resolution crops from the profile PDF:
@@ -84,7 +82,6 @@ export default function PracticePage() {
             >
               <div>
                 <h3>{d.title}</h3>
-                <p className="mt-2 font-sans text-sm text-ink-faint">{d.tags}</p>
               </div>
               <Visual
                 src={d.image}

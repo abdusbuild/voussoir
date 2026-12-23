@@ -32,12 +32,10 @@ export default function Home() {
       <section className="wrap pt-10 pb-16 grid lg:grid-cols-2 gap-12 items-center">
         <div>
           <h1>
-            Built on balance.
-            <br />
-            Defined by intent.
+            We design homes, workplaces and interiors.
           </h1>
           <p className="mt-8 text-ink-soft">
-            Architecture and interior design, Noida.
+            Voussoir is an architecture studio in Noida.
           </p>
         </div>
         <Visual

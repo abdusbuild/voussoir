@@ -13,7 +13,7 @@ export const site = {
   tagline: "Architecture · Interior · Design",
   // Default meta description (140–160 characters), also used on the homepage.
   description:
-    "Architecture and interior design practice in Noida, creating considered spaces through form, material and detail. Built on balance. Defined by intent.",
+    "Voussoir is an architecture and interior design studio in Noida. We design homes, workplaces and interiors across Delhi NCR, Haryana and Madhya Pradesh.",
   siteUrl,
   locale: "en_IN",
   contact: {

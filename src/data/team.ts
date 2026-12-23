@@ -2,7 +2,9 @@ export type TeamMember = {
   slug: string;
   name: string;
   role: string;
-  lines: string[];
+  // Reframes an off-centre portrait: zoom, then how far to shift the photo
+  // left and up, as percentages of the frame's width and height.
+  crop?: { zoom: number; left: number; up: number };
   bio: string[];
   // Selected works from prior professional experience, before Voussoir.
   experience?: string[];
@@ -13,28 +15,21 @@ export const team: TeamMember[] = [
     slug: "nandini-singh",
     name: "Nandini Singh",
     role: "Founder & Architect",
-    lines: ["A curious eye.", "A quiet language.", "A lasting sense of place."],
     bio: [
-      "Nandini Singh approaches architecture with curiosity, seeking not only to understand how a space is made, but how it is felt, remembered and inhabited. Her sensibility is drawn to the quieter relationships within architecture: the way light settles across a surface, how material changes with time, how proportion guides movement, and how a threshold can transform the experience of a place.",
-      "Working across architecture and interiors, she moves between the larger architectural idea and the intimacy of detail. Her work seeks a balance between clarity and character, spaces that are contemporary without being transient, expressive without excess, and rooted in the circumstances that give them meaning.",
-      "As the Founder & Architect of Voussoir, she brings a fresh voice to a practice grounded in experience. Her role is to question, explore and shape, translating observations into a design language that is thoughtful, distinct and quietly confident.",
-      "At the heart of her approach is a belief that architecture is a conversation between place, material, people and time. The intention is not simply to create beautiful spaces, but spaces that gather meaning through the lives lived within them.",
+      "Nandini Singh founded Voussoir and works on both its buildings and its interiors.",
+      "She pays attention to things a drawing does not always show, such as where the light falls through the day, how a material will age, and what a room feels like when you step into it from a narrower one.",
+      "Two founding advisors, Ravi N. Singh and Ismita Singh, work with her. Each has more than 25 years in practice.",
     ],
   },
   {
     slug: "ravi-n-singh",
     name: "Ravi N. Singh",
-    role: "Founding Advisor — Architecture & Technical",
-    lines: [
-      "The experience behind the idea.",
-      "The precision behind the vision.",
-      "The backbone behind Voussoir.",
-    ],
+    role: "Founding Advisor, Architecture & Technical",
+    crop: { zoom: 1.3, left: 30, up: 15 },
     bio: [
-      "With over 25 years of architectural practice, Ravi N. Singh is the backbone of Voussoir, bringing to the practice the depth of experience, technical understanding and practical knowledge built through decades of architectural work. His professional journey spans hospitality, commercial, residential, institutional, industrial, township, sports and large-scale developments, giving him a broad understanding of architecture across varied scales and complexities.",
-      "His strength lies in bridging the distance between an idea and its realisation. From architectural design and development to technical resolution, consultant coordination, project management and site execution, he brings a rigorous understanding of how architecture is resolved, coordinated and ultimately built.",
-      "At Voussoir, his experience provides the stability behind the creative vision, grounding ideas in practicality while protecting their architectural intent through every stage of the process. His approach is precise, hands-on and deeply connected to the realities of construction.",
-      "There is also a quiet continuity in his journey: Voussoir Architects, Interiors & Project Management was part of his professional practice as early as 2001–02, making the name itself a thread connecting his earlier work to the practice it has become today.",
+      "Ravi N. Singh has practised architecture for more than 25 years. He has worked on Marriott and Westin hotels, breweries for Carlsberg at Mysuru and Dharuhera, offices for GAIL and Indian Oil, and townships in Noida and Gurgaon.",
+      "He knows the whole run of a project, from design and working drawings to consultants, contractors and the site. At Voussoir he looks after the technical side: whether a design can be built as drawn, and what has to change if it can't.",
+      "The name is older than the present studio. In 2001–02 he was already using it, as Voussoir Architects, Interiors & Project Management.",
     ],
     experience: [
       "Marriott Hotel at Gurugram, Sohna Road",
@@ -125,16 +120,11 @@ export const team: TeamMember[] = [
   {
     slug: "ismita-singh",
     name: "Ismita Singh",
-    role: "Founding Advisor — Design & Sustainability",
-    lines: [
-      "Experience that informs.",
-      "Sustainability that responds.",
-      "Architecture that endures.",
-    ],
+    role: "Founding Advisor, Design & Sustainability",
     bio: [
-      "With 25+ years of experience in architecture and design, Ismita Singh brings to Voussoir a perspective shaped by leadership, multidisciplinary practice and a deep understanding of how architecture responds to people, place and the environment. Her professional journey spans industrial, institutional, educational, commercial, hospitality, office and large-scale developments, giving her a broad understanding of architecture across diverse scales and contexts.",
-      "Her practice is grounded in architectural design, design development and studio leadership, with extensive experience in multidisciplinary coordination and green building certification through GRIHA and IGBC. She brings together design intent, environmental responsibility and technical understanding to create architecture that is thoughtful, responsive and enduring.",
-      "At Voussoir, her experience adds a measured and informed voice to the practice — balancing creative ambition with the responsibility of designing for people, performance and place. Her leadership and experience provide depth to the practice, while her understanding of sustainability strengthens its commitment to architecture that is conscious of its impact and built to endure.",
+      "Ismita Singh has worked in architecture and design for more than 25 years. Much of her earlier work was industrial and institutional, including breweries and distilleries, engineering colleges in Bhopal, and offices for GAIL and Indian Oil.",
+      "She has led design studios, coordinated large consultant teams, and worked on green building certification under both GRIHA and IGBC.",
+      "At Voussoir she advises on design and sustainability.",
     ],
     experience: [
       "Bottling and brewery plant at Ras Al Khaimah for FALCON Breweries, Dubai",
