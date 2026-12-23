@@ -139,7 +139,7 @@ export default function ContactForm() {
       onInput={handleInput}
       noValidate
       aria-describedby="form-status"
-      className="mt-12 space-y-6 max-w-sm"
+      className="w-full max-w-xl space-y-6"
     >
       <p className="font-sans text-sm text-ink-faint">
         All fields are required unless marked optional.
@@ -268,7 +268,7 @@ export default function ContactForm() {
         <button
           type="submit"
           disabled={pending}
-          className="btn-morph text-base sm:text-[0.9375rem] font-medium bg-ink text-paper px-6 py-3 hover:bg-accent disabled:opacity-60 disabled:cursor-wait"
+          className="btn text-base sm:text-[0.9375rem] font-medium bg-ink text-paper px-6 py-3 hover:bg-accent disabled:opacity-60 disabled:cursor-wait"
         >
           {pending ? "Sending…" : "Send message"}
         </button>

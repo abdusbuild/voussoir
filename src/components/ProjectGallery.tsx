@@ -202,17 +202,17 @@ export default function ProjectGallery({
         )}
         {heroOverlay && (
           <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/75 via-ink/35 to-transparent pt-32 pb-10 sm:pb-14 text-paper">
-            <div className="mx-auto max-w-7xl px-5 sm:px-8">{heroOverlay}</div>
+            <div className="wrap">{heroOverlay}</div>
           </div>
         )}
       </div>
 
       {intro}
 
-      <div className="mx-auto max-w-7xl px-5 sm:px-8">
+      <div className="wrap">
         {rows.map((row, r) => (
           <Fragment key={r}>
-            <div data-reveal="" className="mt-6 sm:mt-10">
+            <div className="mt-6 sm:mt-10">
               {row.kind === "full" && trigger(row.i, "", natural(row.i))}
               {row.kind === "single" && trigger(row.i, "mx-auto md:w-1/2", natural(row.i))}
               {row.kind === "pair" && (

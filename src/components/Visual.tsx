@@ -24,7 +24,6 @@ export default function Visual({
   width,
   height,
   sketch = false,
-  zoom = true,
 }: {
   src: string;
   alt: string;
@@ -42,17 +41,13 @@ export default function Visual({
   // Pencil sketch on an off-white sheet. The sheet is multiplied onto the
   // page colour so the lines read as drawn on the paper, and the drawing is
   // contained rather than cropped. Never use for colour photography —
-  // multiply muddies it. The container is bg-paper, not transparent: <main>
+  // multiply muddies it. The container is bg-paper-grain, not transparent: <main>
   // is its own stacking context (z-index), so a blend inside it can't reach
   // the body background.
   sketch?: boolean;
-  // Scale up on hover. Turn off for low-resolution files, where the zoom
-  // magnifies the softness.
-  zoom?: boolean;
 }) {
   const [failed, setFailed] = useState(false);
-  const hoverZoom = zoom ? "transition-transform duration-700 ease-out group-hover:scale-110" : "";
-  const surface = sketch ? "bg-paper" : "bg-paper-soft";
+  const surface = sketch ? "bg-paper-grain" : "bg-paper-soft";
   const blend = sketch ? "mix-blend-multiply" : "";
 
   if (failed) {
@@ -83,7 +78,7 @@ export default function Visual({
 
   if (natural) {
     return (
-      <div className={`group overflow-hidden ${surface} ${className}`}>
+      <div className={`overflow-hidden ${surface} ${className}`}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={src}
@@ -92,21 +87,21 @@ export default function Visual({
           height={height}
           loading={priority ? "eager" : "lazy"}
           onError={() => setFailed(true)}
-          className={`block h-auto w-full transition-transform duration-700 ease-out group-hover:scale-105 ${blend}`}
+          className={`block h-auto w-full ${blend}`}
         />
       </div>
     );
   }
 
   return (
-    <div className={`group relative overflow-hidden ${surface} ${className}`}>
+    <div className={`relative overflow-hidden ${surface} ${className}`}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={src}
         alt={alt}
         loading={priority ? "eager" : "lazy"}
         onError={() => setFailed(true)}
-        className={`absolute inset-0 h-full w-full ${hoverZoom} ${
+        className={`absolute inset-0 h-full w-full ${
           sketch ? `object-contain ${blend}` : "object-cover"
         }`}
       />

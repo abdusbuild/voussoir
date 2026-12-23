@@ -83,23 +83,17 @@ export default function Header() {
         if (isFocusVisible(e.target)) setScrolledAway(false);
       }}
       className={`sticky top-0 z-40 border-b [transition:transform_250ms_ease-out,background-color_200ms_ease,border-color_200ms_ease] motion-reduce:transition-none ${
-        solid ? "bg-paper/90 backdrop-blur-sm border-line-soft!" : "bg-transparent border-transparent!"
+        solid ? "bg-paper-grain border-line-soft!" : "bg-transparent border-transparent!"
       } ${hidden ? "[transform:translateY(-100%)]" : ""}`}
     >
-      <div className="mx-auto max-w-7xl px-5 sm:px-8 h-(--header-h) flex items-center justify-between">
+      <div className="wrap h-(--header-h) flex items-center justify-between">
         <Link
           href="/"
           onClick={() => setOpen(false)}
           aria-label="Voussoir — Home"
-          className="group relative tap flex items-center text-ink"
+          className="tap flex items-center text-ink"
         >
           <Logo markClassName="h-8 md:h-9 w-auto" wordmarkClassName="text-2xl md:text-[1.75rem]" />
-          <span
-            aria-hidden="true"
-            className="pointer-events-none absolute left-1/2 top-full mt-2 -translate-x-1/2 whitespace-nowrap bg-ink px-2.5 py-1 font-sans text-xs font-medium text-paper opacity-0 transition-opacity duration-200 [@media(hover:hover)]:group-hover:opacity-100 group-focus-visible:opacity-100"
-          >
-            Home
-          </span>
         </Link>
 
         <nav className="hidden lg:flex items-center gap-8">
@@ -139,7 +133,7 @@ export default function Header() {
       </div>
 
       {open && (
-        <nav className="lg:hidden border-t border-line-soft px-5 sm:px-8 py-4 flex flex-col sm:gap-4 bg-paper">
+        <nav className="lg:hidden border-t border-line-soft px-(--gutter) py-4 flex flex-col sm:gap-4 bg-paper-grain">
           {navLinks.map((link) => {
             const active = pathname === link.href;
             return (

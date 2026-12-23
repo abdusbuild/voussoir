@@ -23,7 +23,7 @@ export const privacyPolicy: Policy = {
   title: "Privacy Policy",
   lastUpdated: "14 September 2026",
   intro: [
-    "Voussoir (\"Voussoir\", \"we\", \"us\" or \"our\") respects your privacy and is committed to protecting the personal information you share with us through www.voussoir.in (the \"Site\"). This Privacy Policy explains what information we collect, how we use it, and the choices available to you.",
+    "Voussoir (\"Voussoir\", \"we\", \"us\" or \"our\") respects your privacy and is committed to protecting the personal information you share with us through voussoir.in (the \"Site\"). This Privacy Policy explains what information we collect, how we use it, and the choices available to you.",
     "By using the Site, you agree to the collection and use of information in accordance with this policy. If you do not agree with the terms of this policy, please do not use the Site.",
   ],
   sections: [
@@ -124,7 +124,7 @@ export const termsOfService: Policy = {
   title: "Terms of Service",
   lastUpdated: "14 September 2026",
   intro: [
-    "These Terms of Service (\"Terms\") govern your access to and use of www.voussoir.in (the \"Site\"), operated by Voussoir (\"Voussoir\", \"we\", \"us\" or \"our\"). By accessing or using the Site, you agree to be bound by these Terms. If you do not agree, please do not use the Site.",
+    "These Terms of Service (\"Terms\") govern your access to and use of voussoir.in (the \"Site\"), operated by Voussoir (\"Voussoir\", \"we\", \"us\" or \"our\"). By accessing or using the Site, you agree to be bound by these Terms. If you do not agree, please do not use the Site.",
   ],
   sections: [
     {
@@ -218,7 +218,7 @@ export const cookiePolicy: Policy = {
   title: "Cookie Policy",
   lastUpdated: "14 September 2026",
   intro: [
-    "This Cookie Policy explains how Voussoir (\"we\", \"us\" or \"our\") uses cookies and similar technologies on www.voussoir.in (the \"Site\"), and how you can control them.",
+    "This Cookie Policy explains how Voussoir (\"we\", \"us\" or \"our\") uses cookies and similar technologies on voussoir.in (the \"Site\"), and how you can control them.",
   ],
   sections: [
     {

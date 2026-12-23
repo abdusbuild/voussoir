@@ -11,6 +11,9 @@ const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").re
 export const site = {
   name: "Voussoir",
   tagline: "Architecture · Interior · Design",
+  // Default meta description (140–160 characters), also used on the homepage.
+  description:
+    "Architecture and interior design practice in Noida, creating considered spaces through form, material and detail. Built on balance. Defined by intent.",
   siteUrl,
   locale: "en_IN",
   contact: {

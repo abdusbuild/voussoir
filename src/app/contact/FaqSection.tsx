@@ -1,4 +1,5 @@
 import { faqs } from "@/data/faq";
+import JsonLd from "@/components/JsonLd";
 
 // Hidden entirely until at least 3 questions are answered — no placeholders,
 // and no JSON-LD either.
@@ -21,14 +22,9 @@ export default function FaqSection() {
   return (
     <section
       aria-labelledby="faq-heading"
-      className="mx-auto max-w-7xl px-5 sm:px-8 pb-24 grid gap-12 lg:grid-cols-12 lg:gap-16"
+      className="wrap pb-24 grid gap-12 lg:grid-cols-12 lg:gap-16"
     >
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
-        }}
-      />
+      <JsonLd data={jsonLd} />
 
       {/* Questions first in the DOM, so on phones the illustration follows them. */}
       <div className="lg:col-span-7 lg:col-start-6 lg:row-start-1">

@@ -28,7 +28,7 @@ const GROUPS = {
   "src/data/projects.ts#hook": {
     part: "A",
     name: "Project one-liners",
-    where: "Home › Selected Work, Projects index, and each project's page",
+    where: "Projects index",
     intro: "The one-line hook shown under each project's name.",
   },
   "src/data/process.ts": {

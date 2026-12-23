@@ -36,7 +36,7 @@ export default function ArchFrame({
       )}
       <div
         className={`relative aspect-[3/4] w-full overflow-hidden ${
-          sketch ? "bg-paper" : "bg-paper-soft"
+          sketch ? "bg-paper-grain" : "bg-paper-soft"
         }`}
         style={{ borderRadius: "50% 50% 0 0 / 37.5% 37.5% 0 0" }}
       >

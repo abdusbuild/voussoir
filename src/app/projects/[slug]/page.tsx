@@ -3,10 +3,12 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import ProjectGallery from "@/components/ProjectGallery";
-import ProjectHook from "@/components/ProjectHook";
 import ShareButton from "@/components/ShareButton";
 import { projects, type Project } from "@/data/projects";
 import { gallerySlides } from "@/lib/gallery";
+import { pageMetadata } from "@/lib/metadata";
+import { projectSchema } from "@/lib/schema";
+import JsonLd from "@/components/JsonLd";
 
 export function generateStaticParams() {
   return projects.map((p) => ({ slug: p.slug }));
@@ -19,21 +21,18 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const project = projects.find((p) => p.slug === slug);
-  return { title: project ? project.title : "Project not found" };
+  if (!project) return { title: "Project not found", robots: { index: false } };
+  // The project's opengraph-image (its cover as a JPEG) is picked up from
+  // the file next to this page.
+  return pageMetadata({
+    title: `${project.title}, ${project.city}`,
+    description: project.description,
+    path: `/projects/${project.slug}`,
+  });
 }
 
-// *phrase* → the phrase in the accent colour.
-function Emphasis({ text }: { text: string }) {
-  return text.split(/\*([^*]+)\*/).map((part, i) =>
-    i % 2 ? (
-      <span key={i} className="text-accent">
-        {part}
-      </span>
-    ) : (
-      part
-    ),
-  );
-}
+// Write-ups may mark a phrase with *asterisks*; it is set as plain text.
+const plain = (text: string) => text.replace(/\*([^*]+)\*/g, "$1");
 
 function facts(project: Project) {
   // "Completed" only when the status says so; with no status, just the year.
@@ -62,7 +61,7 @@ function related(project: Project, count = 3) {
     .slice(0, count);
 }
 
-const labelClass = "font-sans text-xs font-medium uppercase tracking-[0.16em]";
+const labelClass = "font-sans text-sm";
 
 export default async function ProjectPage({
   params,
@@ -73,28 +72,26 @@ export default async function ProjectPage({
   const project = projects.find((p) => p.slug === slug);
   if (!project) notFound();
 
-  const tags = [...project.categories, project.city];
-
   // Keyed: Next dev flags JSX props handed to a client component as unkeyed
   // list children otherwise.
   const heroOverlay = (
     <div key="overlay">
-      <p className={`${labelClass} text-paper/85`}>{tags.join("  |  ")}</p>
+      <p className={`${labelClass} text-paper/85`}>{project.primaryCategory}, {project.city}</p>
       <h1 className="mt-3 max-w-4xl text-paper">{project.title}</h1>
     </div>
   );
 
   const intro = (
-    <div key="intro" className="mx-auto max-w-7xl px-5 sm:px-8">
+    <div key="intro" className="wrap">
       <div className="flex flex-wrap items-center justify-between gap-4 border-b border-line-soft py-5">
         <Link
           href="/projects"
-          className="link-sweep tap group inline-flex! items-center gap-2 font-sans text-sm font-medium uppercase tracking-[0.14em] text-ink-soft hover:text-accent transition-colors"
+          className="link-sweep tap group inline-flex! items-center gap-2 font-sans text-[0.9375rem] font-medium text-ink-soft hover:text-accent transition-colors"
         >
           <svg
             viewBox="0 0 24 24"
             fill="none"
-            className="h-4 w-4 transition-transform duration-300 group-hover:-translate-x-1"
+            className="h-4 w-4 "
             aria-hidden="true"
           >
             <path
@@ -105,7 +102,7 @@ export default async function ProjectPage({
               strokeLinejoin="round"
             />
           </svg>
-          All Projects
+          All projects
         </Link>
         <ShareButton title={`${project.title} — Voussoir`} />
       </div>
@@ -114,7 +111,7 @@ export default async function ProjectPage({
         {facts(project).map(([label, value]) => (
           <div key={label}>
             <dt className={`${labelClass} text-ink-faint`}>{label}</dt>
-            <dd className="mt-1.5 font-sans text-[0.9375rem] font-medium uppercase tracking-[0.06em] text-ink">
+            <dd className="mt-1.5 font-sans text-[0.9375rem] font-medium text-ink">
               {value}
             </dd>
           </div>
@@ -122,7 +119,7 @@ export default async function ProjectPage({
       </dl>
 
       <p className="mx-auto max-w-3xl py-12 sm:py-16 text-[1.5rem] leading-[1.45] sm:text-[1.75rem] sm:leading-[1.4]">
-        <Emphasis text={project.summary} />
+        {plain(project.summary)}
       </p>
     </div>
   );
@@ -135,13 +132,13 @@ export default async function ProjectPage({
     .map((paragraph, i) => {
       const draft = paragraph.startsWith("TODO");
       return (
-        <div key={i} data-reveal="" className="mx-auto max-w-3xl py-10 sm:py-14">
+        <div key={i} className="mx-auto max-w-3xl py-10 sm:py-14">
           <p
             className={`text-ink-soft sm:text-[1.3125rem] sm:leading-[1.65] ${
               draft ? "outline-1 outline-dashed outline-offset-4 outline-accent" : ""
             }`}
           >
-            <Emphasis text={draft ? paragraph.replace(/^TODO:\s*/, "") : paragraph} />
+            {plain(draft ? paragraph.replace(/^TODO:\s*/, "") : paragraph)}
           </p>
         </div>
       );
@@ -151,6 +148,7 @@ export default async function ProjectPage({
 
   return (
     <>
+      <JsonLd data={projectSchema(project)} />
       <ProjectGallery
         slides={gallerySlides(
           project.gallery.map((src, i) => ({
@@ -163,12 +161,12 @@ export default async function ProjectPage({
         interludes={interludes}
       />
 
-      <section className="mx-auto max-w-7xl px-5 sm:px-8 pt-20 sm:pt-28 pb-16">
+      <section className="wrap pt-20 sm:pt-28 pb-16">
         <div className="flex items-baseline justify-between gap-4 border-t border-line-soft pt-8">
-          <h2>More</h2>
+          <h2>More projects</h2>
           <Link
             href="/projects"
-            className="link-sweep tap font-sans text-sm font-medium uppercase tracking-[0.14em] text-ink-soft hover:text-accent transition-colors"
+            className="link-sweep tap font-sans text-[0.9375rem] font-medium text-ink-soft hover:text-accent transition-colors"
           >
             View all
           </Link>
@@ -179,7 +177,6 @@ export default async function ProjectPage({
             <Link
               key={p.slug}
               href={`/projects/${p.slug}`}
-              data-reveal=""
               className="group block outline-accent outline-offset-4 focus-visible:outline-2"
             >
               <div className="relative aspect-[4/3] overflow-hidden bg-paper-soft">
@@ -188,16 +185,15 @@ export default async function ProjectPage({
                   alt=""
                   fill
                   sizes="(min-width: 1280px) 384px, (min-width: 768px) calc(33vw - 32px), calc(100vw - 40px)"
-                  className="object-cover motion-safe:transition-transform motion-safe:duration-700 motion-safe:ease-out lg:group-hover:motion-safe:scale-[1.03]"
+                  className="object-cover"
                 />
               </div>
-              <p className={`${labelClass} mt-5 text-ink-faint`}>
-                {p.primaryCategory} · {p.city}
-              </p>
-              <h3 className="mt-2 text-[1.625rem] group-hover:text-accent transition-colors">
+              <h3 className="mt-4 group-hover:text-accent transition-colors">
                 {p.title}
               </h3>
-              <ProjectHook hook={p.hook} className="mt-2 text-ink-soft leading-snug" />
+              <p className={`${labelClass} mt-1 text-ink-soft`}>
+                {p.primaryCategory} · {p.city}
+              </p>
             </Link>
           ))}
         </div>

@@ -11,7 +11,7 @@ export default function PolicyPage({
 }) {
   return (
     <div className="mx-auto max-w-3xl px-5 sm:px-8 py-16">
-      <SectionHeader title={policy.title} />
+      <SectionHeader as="h1" title={policy.title} />
 
       <p className="mt-6 font-sans text-sm text-ink-soft">
         Last updated: {policy.lastUpdated}

@@ -6,7 +6,7 @@
   --color-paper-deep: #e6ded0;
   --color-ink: #201c18;
   --color-ink-soft: #55504a;
-  --color-ink-faint: #8a837a;
+  --color-ink-faint: #6b655d;
   --color-accent: #97321f;
   --color-accent-deep: #7a2716;
   --color-line: rgba(32, 28, 24, 0.18);
@@ -56,6 +56,19 @@ html {
   }
 }
 
+/* Page container — near full width with slim side margins, as on
+   studiolotus.in. Capped only on very wide screens. */
+:root {
+  --gutter: max(1.25rem, 2.5vw);
+}
+
+@utility wrap {
+  width: 100%;
+  max-width: 120rem;
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
 /* Anchor targets land a little below the sticky header. */
 @utility scroll-mt-header {
   scroll-margin-top: calc(var(--header-h) + 2rem);
@@ -66,7 +79,7 @@ html {
 }
 
 body {
-  background-color: var(--color-paper);
+  background: var(--color-paper) url("/textures/paper.webp") 0 0 / 640px 560px;
   color: var(--color-ink);
   font-family: var(--font-serif);
   font-weight: 400;
@@ -84,19 +97,21 @@ body {
   }
 }
 
-/* Subtle procedural paper grain — a single tiny SVG noise tile, not a scanned
-   texture image. Applied once to the page background only, never on cards,
-   buttons, or text-bearing surfaces, so contrast never suffers. */
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  opacity: 0.5;
-  mix-blend-mode: multiply;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.13  0 0 0 0 0.11  0 0 0 0 0.09  0 0 0 0.045 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  background-size: 180px 180px;
+/* Rough paper — a seamless tile of pressed-fibre ridges, already tinted to
+   --color-paper (regenerate with scripts/make-paper-texture.mjs if that colour
+   changes). Used on the page itself and on any surface that should read as
+   the same sheet. */
+@utility bg-paper-grain {
+  background: var(--color-paper) url("/textures/paper.webp") 0 0 / 640px 560px;
+}
+
+/* The page's paper in the tone of the pencil sketch sheets (#f6f6f6 multiplied
+   onto it), fading back to plain paper at the bottom. */
+@utility bg-sketch-sheet {
+  background:
+    linear-gradient(to bottom, #f6f6f6 calc(100% - 10rem), #fff),
+    var(--color-paper) url("/textures/paper.webp") 0 0 / 640px 560px;
+  background-blend-mode: multiply, normal;
 }
 
 #__next-root,
@@ -116,7 +131,7 @@ main {
   select,
   label,
   dt,
-  .btn-morph {
+  .btn {
     font-family: var(--font-sans);
   }
 
@@ -124,7 +139,7 @@ main {
   h2,
   h3 {
     font-family: var(--font-serif);
-    font-weight: 300;
+    font-weight: 400;
   }
 
   h1 {
@@ -133,7 +148,9 @@ main {
     letter-spacing: -0.02em;
   }
 
-  h2 {
+  /* .h2-style: a page's h1 set at h2 size (Practice, Studio, policies). */
+  h2,
+  .h2-style {
     font-size: clamp(2rem, 2.5vw + 1rem, 3.25rem);
     line-height: 1.1;
     letter-spacing: -0.015em;
@@ -143,15 +160,6 @@ main {
     font-size: 1.5rem;
     line-height: 1.2;
     letter-spacing: -0.01em;
-  }
-
-  /* Weight 300 breaks up on small screens. */
-  @media (width < 40rem) {
-    h1,
-    h2,
-    h3 {
-      font-weight: 400;
-    }
   }
 }
 
@@ -174,16 +182,8 @@ main {
   color: var(--color-paper);
 }
 
-/* Corner-morph hover — a sharp-cornered surface grows one soft, oversized
-   corner on hover. No color changes here; layer this alongside whatever
-   color/background hover utilities are already present. */
-.btn-morph {
-  transition: border-radius 0.35s ease, background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
-}
-
-.btn-morph:hover {
-  border-top-left-radius: 1.25rem;
-  border-bottom-right-radius: 1.25rem;
+.btn {
+  transition: background-color 0.2s ease;
 }
 
 /* Tap target — on phones, pads a link or control vertically to at least
@@ -232,23 +232,6 @@ main {
     linear-gradient(to right, transparent, #000 14%, #000 86%, transparent),
     linear-gradient(to bottom, transparent, #000 10%, #000 88%, transparent);
   mask-composite: intersect;
-}
-
-/* Scroll reveal — tiles and cards fade up as they enter the viewport. The
-   states are set by RevealObserver; html.js-reveal is added before paint only
-   when JS and IntersectionObserver are available. Transform and opacity only,
-   so the element keeps its space while hidden. */
-@media (prefers-reduced-motion: no-preference) {
-  .js-reveal [data-reveal="hidden"] {
-    opacity: 0;
-    transform: translateY(24px);
-  }
-
-  .js-reveal [data-reveal="in"] {
-    transition:
-      opacity 600ms cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0ms),
-      transform 600ms cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0ms);
-  }
 }
 
 /* FAQ disclosure — hides the native triangle in every browser and draws a

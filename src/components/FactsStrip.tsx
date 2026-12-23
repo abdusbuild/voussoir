@@ -6,7 +6,7 @@ export default function FactsStrip() {
   if (known.length < 3) return null;
 
   return (
-    <section className="mx-auto max-w-7xl px-5 sm:px-8 py-12">
+    <section className="wrap py-12">
       <dl className="grid grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-10 border-y border-line py-10">
         {known.map((f) => (
           <div key={f.label} className="flex flex-col-reverse">
