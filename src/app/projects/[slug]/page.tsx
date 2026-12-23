@@ -154,6 +154,7 @@ export default async function ProjectPage({
           project.gallery.map((src, i) => ({
             src,
             alt: `${project.title} — view ${i + 1}`,
+            drawing: project.drawings?.[i + 1],
           })),
         )}
         heroOverlay={heroOverlay}

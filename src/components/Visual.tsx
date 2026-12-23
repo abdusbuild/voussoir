@@ -38,17 +38,23 @@ export default function Visual({
   // before the file loads (no layout shift).
   width?: number;
   height?: number;
-  // Pencil sketch on an off-white sheet. The sheet is multiplied onto the
-  // page colour so the lines read as drawn on the paper, and the drawing is
+  // Pencil sketch on an off-white sheet. Brightness lifts the sheet to pure
+  // white so it vanishes when multiplied, leaving only the lines on the
+  // page. The lines read as drawn on the paper, and the drawing is
   // contained rather than cropped. Never use for colour photography —
   // multiply muddies it. The container is bg-paper-grain, not transparent: <main>
   // is its own stacking context (z-index), so a blend inside it can't reach
   // the body background.
-  sketch?: boolean;
+  // A number sets the brightness for sheets with darker or lighter paper.
+  sketch?: boolean | number;
 }) {
   const [failed, setFailed] = useState(false);
-  const surface = sketch ? "bg-paper-grain" : "bg-paper-soft";
-  const blend = sketch ? "mix-blend-multiply" : "";
+  const isSketch = sketch !== false;
+  const surface = isSketch ? "bg-paper-grain" : "bg-paper-soft";
+  const blend = isSketch ? "mix-blend-multiply" : "";
+  const style = isSketch
+    ? { filter: `brightness(${typeof sketch === "number" ? sketch : 1.05})` }
+    : undefined;
 
   if (failed) {
     return (
@@ -87,6 +93,7 @@ export default function Visual({
           height={height}
           loading={priority ? "eager" : "lazy"}
           onError={() => setFailed(true)}
+          style={style}
           className={`block h-auto w-full ${blend}`}
         />
       </div>
@@ -101,8 +108,9 @@ export default function Visual({
         alt={alt}
         loading={priority ? "eager" : "lazy"}
         onError={() => setFailed(true)}
+        style={style}
         className={`absolute inset-0 h-full w-full ${
-          sketch ? `object-contain ${blend}` : "object-cover"
+          isSketch ? `object-contain ${blend}` : "object-cover"
         }`}
       />
     </div>

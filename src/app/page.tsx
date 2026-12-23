@@ -8,7 +8,7 @@ import SectionHeader from "@/components/SectionHeader";
 import Visual from "@/components/Visual";
 import ProjectGrid from "@/components/ProjectGrid";
 import { featuredSlugs, projects } from "@/data/projects";
-import ArchFrame from "@/components/ArchFrame";
+import { webpSize } from "@/lib/gallery";
 import FactsStrip from "@/components/FactsStrip";
 
 const featured = featuredSlugs
@@ -75,13 +75,13 @@ export default function Home() {
             About the studio
           </Link>
         </div>
-        <div className="w-full max-w-sm mx-auto lg:mr-0">
-          <ArchFrame
-            src="/sketches/studies-2.webp"
-            alt="Pencil studies of arches and volumes"
-            sketch
-          />
-        </div>
+        <Visual
+          src="/sketches/studies-2.webp"
+          alt="Pencil studies of arches and volumes"
+          {...webpSize("/sketches/studies-2.webp")}
+          natural
+          sketch
+        />
       </section>
     </div>
   );

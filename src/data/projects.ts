@@ -58,6 +58,10 @@ export type Project = {
   photographers?: string[];
   cover: string;
   gallery: string[];
+  // Plans and concept boards in the gallery: photo number → the brightness
+  // that lifts its paper to white, so it blends into the page (see Visual).
+  // Darker paper needs a higher value; pure white is 1.
+  drawings?: Record<number, number>;
   // One-sentence line shown under the project card.
   hook?: string;
 };
@@ -92,6 +96,7 @@ export const projects: Project[] = [
     ],
     hook: "TODO: A processing facility of solid masonry volumes, a perforated jaali and greenery on every level.",
     ...images("meatzza", 4),
+    drawings: { 4: 1.06 },
   },
   {
     slug: "vana-residence",
@@ -113,6 +118,7 @@ export const projects: Project[] = [
     ],
     hook: "TODO: A warm, minimal home of natural wood and stone, open to the outdoors.",
     ...images("vana", 18),
+    drawings: { 18: 1.03 },
   },
   {
     slug: "farmhouse-greater-noida",
@@ -134,6 +140,7 @@ export const projects: Project[] = [
     ],
     hook: "TODO: A U-shaped farmhouse organised around a central courtyard and pool, open yet private.",
     ...images("farmhouse", 10),
+    drawings: { 5: 1.14, 10: 1.08 },
   },
   {
     slug: "escon-office",
@@ -155,6 +162,7 @@ export const projects: Project[] = [
     ],
     hook: "TODO: A workplace built around a sculptural ceiling and terrazzo-clad desk at reception.",
     ...images("escon", 5),
+    drawings: { 5: 1 },
   },
   {
     slug: "panache-villa",
@@ -176,6 +184,7 @@ export const projects: Project[] = [
     ],
     hook: "TODO: A private villa layered in stone, wood and brass, carried from render to site.",
     ...images("panache", 19),
+    drawings: { 19: 1.08 },
   },
   {
     slug: "serene-residence",
@@ -217,6 +226,7 @@ export const projects: Project[] = [
     ],
     hook: "TODO: A soft neutral home of layered ceilings and arches, planned around light and air.",
     ...images("aria-vista", 6),
+    drawings: { 6: 1.07 },
   },
   {
     slug: "the-alcove",
@@ -258,6 +268,7 @@ export const projects: Project[] = [
     ],
     hook: "TODO: An early courtyard residence organised into public, semi-private and private zones.",
     ...images("vijayvargiya", 2),
+    drawings: { 2: 1 },
   },
 ];
 

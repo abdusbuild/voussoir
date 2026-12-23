@@ -10,6 +10,8 @@ export type GallerySlide = {
   srcSet: { src: string; width: number; height: number }[];
   // Shown by the lightbox only when present. Alt text is never used as a caption.
   description?: string;
+  // Set on drawings only: the brightness that takes the paper to white.
+  drawing?: number;
 };
 
 // Largest width requested from the image optimizer for the lightbox.
@@ -35,8 +37,8 @@ export function webpSize(src: string) {
 
 // Full-size slides for the lightbox: optimizer URLs at each device size below
 // the original's width (capped at 2048w), plus the original file itself.
-export function gallerySlides(images: { src: string; alt: string; caption?: string }[]) {
-  return images.map(({ src, alt, caption }): GallerySlide => {
+export function gallerySlides(images: { src: string; alt: string; caption?: string; drawing?: number }[]) {
+  return images.map(({ src, alt, caption, drawing }): GallerySlide => {
     const { width, height } = webpSize(src);
     const { props } = getImageProps({ src, alt: "", fill: true, sizes: "100vw" });
     const srcSet = (props.srcSet ?? "")
@@ -48,6 +50,6 @@ export function gallerySlides(images: { src: string; alt: string; caption?: stri
       })
       .filter((s) => s.width < width && s.width <= MAX_WIDTH);
     srcSet.push({ src, width, height });
-    return { src, alt, width, height, srcSet, ...(caption && { description: caption }) };
+    return { src, alt, width, height, srcSet, ...(caption && { description: caption }), drawing };
   });
 }

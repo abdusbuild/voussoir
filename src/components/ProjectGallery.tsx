@@ -43,22 +43,27 @@ type Row =
 // Groups the photos after the hero into an editorial run: landscapes
 // alternate between full width and side-by-side pairs, portraits pair up
 // with the next portrait, and a lone portrait sits centred on its own.
+// Drawings always get a full row, since pairs are cropped.
 function layoutRows(slides: GallerySlide[]): Row[] {
   const rows: Row[] = [];
+  const drawing = (i: number) => slides[i].drawing !== undefined;
   const portrait = (i: number) => slides[i].height > slides[i].width;
   let pairNext = false;
   let i = 1;
   while (i < slides.length) {
     const next = i + 1 < slides.length ? i + 1 : null;
-    if (portrait(i)) {
-      if (next !== null && portrait(next)) {
+    if (drawing(i)) {
+      rows.push({ kind: "full", i });
+      i += 1;
+    } else if (portrait(i)) {
+      if (next !== null && portrait(next) && !drawing(next)) {
         rows.push({ kind: "pair", a: i, b: next });
         i += 2;
       } else {
         rows.push({ kind: "single", i });
         i += 1;
       }
-    } else if (pairNext && next !== null && !portrait(next)) {
+    } else if (pairNext && next !== null && !portrait(next) && !drawing(next)) {
       rows.push({ kind: "pair", a: i, b: next });
       pairNext = false;
       i += 2;
@@ -179,6 +184,7 @@ export default function ProjectGallery({
       width={slides[i].width}
       height={slides[i].height}
       natural
+      sketch={slides[i].drawing}
     />
   );
 
